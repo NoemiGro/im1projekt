@@ -1,2 +1,52 @@
-.chopf{background-color:#D8A6D1;
-padding: 5px}
+.chopf {background-color:#D8A6D1}
+
+.section1 {background-color:#A6B8A0; margin: 0}
+
+.section2 {background-color:#A6B8A0; margin: 0}
+
+.fuess {background-color:#C55DB7; margin: 0}
+
+
+/* Gstaltig Pünkt */
+.punkt {
+    position: absolute;
+    width: 6%;
+    aspect-ratio: 1 / 1; /*luege öbs no e anderi Version git!*/
+    background-color: #C55DB7;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    opacity:75%;
+}
+
+
+/* Position Pünkt */
+
+.chorb {
+    left: 27.5%;
+    top: 28.4%;
+}
+
+.sattel {
+    left: 39.3%;
+    top: 18.9%;
+}
+
+.lueti {
+    left: 59.8%;
+    top: 16.7%;
+}
+
+.choerbli {
+    left: 70.9%;
+    top: 27.1%;
+}
+
+.freitag {
+    left: 51.2%;
+    top: 50.1%;
+}
+
+.stange {
+    left: 62.2%;
+    top: 66.7%;
+}
