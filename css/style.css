@@ -450,8 +450,75 @@ body {
     margin-top: 100px;
     color: var(--schwarz);
 }
+/* ========================================
+Impressum
+======================================== */
+/* Hauptbereich Impressum */
+.impressum {
+    min-height: calc(100vh - 176px);
+    background-color: var(--gruen);
+
+    display: flex;
+    flex-direction: column;
 
 
+    padding: 60px 10%;
+    gap: var(--abstand-mittel);
+}
+
+/* Hauptüberschrift */
+.impressum h1 {
+    font-family: var(--font-heading-3);
+    font-size: var(--heading-3-size);
+    font-weight: normal;
+    margin: 0;
+}
+
+/* Einleitungstext */
+.impressum > p {
+    font-family: var(--font-heading-4);
+    font-size: var(--heading-4-size);
+    font-weight: normal;
+    margin: 0;
+}
+
+/* Einzelne Abschnitte */
+.impressum section {
+    font-family: var(--font-paragraph);
+    font-size: var(--paragraph-size);
+    font-weight: normal;
+
+    width: 100%;
+    max-width: 700px;
+
+    display: flex;
+    flex-direction: column;
+    gap: var(--abstand-mittel);
+}
+
+/* Unterüberschriften */
+.impressum h4 {
+    font-family: var(--font-heading-4);
+    font-size: var(--heading-4-size);
+    font-weight: normal;
+    margin: 0;
+    text-align: left;
+}
+
+/* Text */
+.impressum p {
+    line-height: 1.6;
+}
+
+/* Adresse */
+.impressum address {
+    font-style: normal;
+    line-height: 1.6;
+}
+
+.impressum address p {
+    margin: 0;
+}
 /* ========================================
    8. FOOTER
 ======================================== */
