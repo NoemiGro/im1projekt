@@ -390,6 +390,67 @@ body {
     object-fit: cover;
     border-radius: var(--rundung-gross);
 }
+/* ========================================
+ Uebermich
+======================================== */
+/* Hauptbereich */
+.uebermich {
+    min-height: calc(100vh - 176px);
+    background-color: var(--gruen);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--abstand-gross);
+
+    padding: 60px 5%;
+}
+
+/* Bild */
+.uebermich > img {
+    width: 50%;
+    height: 1000px;
+
+    object-fit: cover;
+    border-radius: 45px;
+}
+
+/* Textbox */
+.uebermich div {
+    width: 47%;
+    height: 1000px;
+
+    background-color: var(--rosa-hell);
+    border-radius: 65px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 55px 40px;
+}
+
+/* Überschrift */
+.uebermich h1 {
+    font-family: var(--font-heading-3);
+    font-size: var(--heading-3-size);
+    font-weight: normal;
+    text-align: center;
+    color: var(--schwarz);
+}
+
+/* Beschreibung */
+.uebermich h4 {
+    font-family: var(--font-heading-4);
+    font-size: var(--heading-4-size);
+    font-weight: normal;
+    line-height: 1.45;
+    text-align: center;
+
+    margin-top: 100px;
+    color: var(--schwarz);
+}
+
 
 /* ========================================
    8. FOOTER
