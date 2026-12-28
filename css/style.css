@@ -106,6 +106,9 @@ body {
     height: 0.8em;
     object-fit: contain;
     vertical-align: middle;
+    margin: 0 -0.12em;
+    position: relative;
+    z-index: 2;
 }
 
 /* Navigation */
@@ -335,6 +338,9 @@ body {
     height: 0.85em;
     object-fit: contain;
     vertical-align: middle;
+    margin: 0 -0.12em;
+    position: relative;
+    z-index: 2;
 }
 
 
@@ -614,7 +620,7 @@ Impressum
     margin: 0;
 }
 /* ========================================
-   8. FOOTER
+FOOTER
 ======================================== */
 
 .fuess {
@@ -659,610 +665,265 @@ Impressum
     opacity: 75%;
 }
 
-
 /* ========================================
-   9. RESPONSIVE DESIGN
+Responsive Design
 ======================================== */
-
-/* Tablet und kleinere Laptops */
-@media (max-width: 900px) {
-
-    .chopf {
-        padding: 8px 3%;
-    }
-
-    .chopf p {
-        font-size: clamp(42px, 8vw, 80px);
-    }
-
-    .chopf nav {
-        gap: 20px;
-    }
-
-    .chopf nav a {
-        font-size: 20px;
-    }
-
-    .section1 > div:first-child {
-        width: 90%;
-    }
-
-    .section1 > div:last-child {
-        right: 3%;
-        bottom: 5%;
-    }
-
-    .section1 h3 {
-        font-size: 24px;
-    }
-
-    .section2 > h2 {
-        font-size: clamp(48px, 8vw, 72px);
-    }
-
-    .section2 > section {
-        width: 92%;
-        gap: 12px 16px;
-    }
-
-    .section2 > section h3 {
-        font-size: 30px;
-    }
-
-    .section2 > section p {
-        font-size: 18px;
-    }
+@media (max-width: 768px) {
+/* HEADER */
+.chopf {
+    min-height: auto;
+    padding: 12px 3%;
+    gap: 10px;
 }
 
-
-/* Handy */
-@media (max-width: 600px) {
-
-    /* Schriftgrössen */
-    :root {
-        --heading-1-size: var(--mobile-heading-1-size);
-        --heading-2-size: var(--mobile-heading-2-size);
-        --heading-3-size: var(--mobile-heading-3-size);
-        --heading-4-size: var(--mobile-heading-4-size);
-        --paragraph-size: var(--mobile-paragraph-size);
-    }
-
-    /* Header */
-    .chopf {
-        min-height: auto;
-        padding: 12px 10px;
-        flex-direction: column;
-        justify-content: center;
-        gap: 8px;
-    }
-
-    .chopf p {
-        font-size: clamp(28px, 8vw, 38px);
-        letter-spacing: -1px;
-    }
-
-    .chopf p img {
-        width: 0.8em;
-        height: 0.8em;
-    }
-
-    .chopf nav {
-        justify-content: center;
-        gap: 25px;
-    }
-
-    .chopf nav a {
-        font-size: 16px;
-    }
-
-    .chopf nav img {
-        width: 20px;
-        height: 20px;
-    }
-
-
-    /* Fahrradbild */
-    .section1 {
-        padding: 20px 0;
-        flex-direction: column;
-        gap: 15px;
-    }
-
-    .section1 > div:first-child {
-        width: 96%;
-    }
-
-    .section1 > div:last-child {
-        position: static;
-        margin: 0;
-    }
-
-    .section1 h3 {
-        font-size: 20px;
-        padding: 10px 18px;
-    }
-
-    .punkt {
-        width: 7%;
-    }
-
-
-    /* Donnas Geschichte */
-    .section2 {
-        padding: 15px 0 30px;
-    }
-
-    .section2 > h2 {
-        font-size: clamp(28px, 8vw, 38px);
-        margin: 10px 0 25px;
-        padding: 0 4%;
-    }
-
-    /* Geschichten untereinander */
-    .section2 > section {
-        width: 92%;
-        margin: 0 auto 35px;
-
-        display: flex;
-        flex-direction: column;
-        gap: 12px;
-    }
-
-    .section2 > section h3 {
-        width: 100%;
-        font-size: 24px;
-        padding: 12px 10px;
-    }
-
-    .section2 > section img {
-        width: 100%;
-        height: auto;
-        aspect-ratio: 1.35 / 1;
-        border-radius: 20px;
-    }
-
-    .section2 > section p {
-        width: 100%;
-        font-size: 16px;
-        line-height: 1.5;
-        padding: 16px;
-        border-radius: 22px;
-        text-align: left;
-    }
-
-
-    /* Footer */
-    .fuess {
-        padding: 15px 5%;
-    }
-
-    .fuess a {
-        font-size: 15px;
-    }
-
-    .fuess button {
-        font-size: 15px;
-        padding: 8px 12px;
-    }
+.chopf p {
+    font-size: var(--mobile-heading-1-size);
+    letter-spacing: -1px;
 }
 
-
-/* Sehr kleine Handys */
-@media (max-width: 350px) {
-
-    .chopf nav {
-        gap: 16px;
-    }
-
-    .chopf nav a {
-        font-size: 14px;
-    }
-
-    .section2 > section h3 {
-        font-size: 21px;
-    }
-
-    .section2 > section p {
-        font-size: 15px;
-        padding: 13px;
-    }
+.chopf p img {
+    width: 0.8em;
+    height: 0.8em;
 }
 
-/* ========================================
-   MOBILE DESIGN – KONTAKTSEITE
-======================================== */
-
-@media (max-width: 900px) {
-
-    .kontakt {
-        padding: 30px 5%;
-    }
-
-    .contact-form {
-        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-        column-gap: 35px;
-        row-gap: 30px;
-        max-width: 100%;
-    }
-
-    .contact-form textarea {
-        width: 100%;
-        max-width: 100%;
-    }
+.chopf nav {
+    gap: clamp(10px, 2vw, 20px);
 }
 
-
-@media (max-width: 600px) {
-
-    /* Hauptbereich */
-
-    .kontakt {
-        min-height: calc(100vh - 140px);
-        padding: 30px 6%;
-    }
-
-    /* Überschrift */
-
-    .kontakt h1 {
-        font-size: 30px;
-        margin-bottom: 25px;
-    }
-
-    /* Kontaktformular */
-
-    .contact-form {
-        display: grid;
-        grid-template-columns: 1fr;
-        column-gap: 0;
-        row-gap: 12px;
-        width: 100%;
-    }
-
-    /* Beschriftungen */
-
-    .contact-form label {
-        font-size: 18px;
-        margin-top: 12px;
-    }
-
-    /* Eingabefelder */
-
-    .contact-form input {
-        width: 100%;
-        height: 55px;
-        margin-top: 0;
-        padding: 12px 18px;
-        border-radius: 25px;
-        font-family: var(--font-paragraph);
-        font-size: 16px;
-    }
-
-    /* Nachrichtenfeld */
-
-    .contact-form textarea {
-        width: 100%;
-        height: 220px;
-        margin-top: 0;
-        padding: 16px 18px;
-        border-radius: 25px;
-        font-family: var(--font-paragraph);
-        font-size: 16px;
-    }
-
-    /* Absenden-Button */
-
-    .contact-form button {
-        justify-self: center;
-        margin-top: 20px;
-        padding: 12px 30px;
-        font-size: 18px;
-        border-radius: 30px;
-    }
+.chopf nav a {
+    font-size: var(--mobile-paragraph-size);
 }
 
-
-/* Sehr kleine Handys */
-
-@media (max-width: 350px) {
-
-    .kontakt {
-        padding: 25px 5%;
-    }
-
-    .contact-form label {
-        font-size: 16px;
-    }
-
-    .contact-form input {
-        height: 50px;
-    }
-
-    .contact-form textarea {
-        height: 180px;
-    }
+.chopf nav img {
+    width: 20px;
+    height: 20px;
 }
 
-/* ========================================
-   MOBILE DESIGN – IMPRESSUM
-======================================== */
-
-@media (max-width: 900px) {
-
-    .impressum {
-        padding: 45px 7%;
-    }
-
-    .impressum section {
-        max-width: 100%;
-    }
+/* HOMEPAGE */
+.section1 {
+    padding: 20px 0;
+    gap: 15px;
 }
 
-
-@media (max-width: 600px) {
-
-    /* Hauptbereich */
-
-    .impressum {
-        min-height: calc(100vh - 140px);
-        padding: 30px 7%;
-        gap: 22px;
-    }
-
-    /* Hauptüberschrift */
-
-    .impressum h1 {
-        font-size: 32px;
-    }
-
-    /* Einleitung */
-
-    .impressum > p {
-        font-size: 18px;
-        line-height: 1.4;
-    }
-
-    /* Einzelne Abschnitte */
-
-    .impressum section {
-        width: 100%;
-        gap: 12px;
-        font-size: 16px;
-    }
-
-    /* Unterüberschriften */
-
-    .impressum h4 {
-        font-size: 22px;
-    }
-
-    /* Text */
-
-    .impressum p,
-    .impressum address {
-        font-size: 16px;
-        line-height: 1.5;
-    }
-
-    .impressum address {
-        overflow-wrap: anywhere;
-    }
+.section1 > div:first-child {
+    width: 94%;
 }
 
-
-/* Sehr kleine Handys */
-
-@media (max-width: 350px) {
-
-    .impressum {
-        padding: 25px 5%;
-    }
-
-    .impressum h1 {
-        font-size: 28px;
-    }
-
-    .impressum h4 {
-        font-size: 20px;
-    }
-
-    .impressum p,
-    .impressum address {
-        font-size: 15px;
-    }
+.section1 > div:last-child {
+    right: 3%;
+    bottom: 5%;
 }
 
-/* ========================================
-   MOBILE DESIGN – ÜBER MICH
-======================================== */
-
-@media (max-width: 900px) {
-
-    .uebermich {
-        gap: 25px;
-        padding: 40px 5%;
-    }
-
-    .uebermich > img {
-        width: 48%;
-        height: 650px;
-    }
-
-    .uebermich div {
-        width: 52%;
-        height: auto;
-        min-height: 650px;
-        padding: 40px 25px;
-    }
-
-    .uebermich h1 {
-        font-size: 32px;
-    }
-
-    .uebermich h4 {
-        margin-top: 35px;
-        font-size: 20px;
-    }
+.section1 h3 {
+    font-size: var(--mobile-heading-4-size);
+    padding: 10px 16px;
 }
 
-
-@media (max-width: 600px) {
-
-    /* Hauptbereich */
-
-    .uebermich {
-        min-height: auto;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 22px;
-        padding: 30px 6%;
-    }
-
-    /* Bild */
-
-    .uebermich > img {
-        width: 100%;
-        height: auto;
-        max-height: 480px;
-        aspect-ratio: 4 / 5;
-        object-fit: cover;
-        border-radius: 35px;
-    }
-
-    /* Textbox */
-
-    .uebermich div {
-        width: 100%;
-        height: auto;
-        min-height: auto;
-        padding: 25px 22px;
-        border-radius: 40px;
-    }
-
-    /* Überschrift */
-
-    .uebermich h1 {
-        font-size: 30px;
-        margin: 0;
-    }
-
-    /* Beschreibung */
-
-    .uebermich h4 {
-        font-size: 17px;
-        line-height: 1.5;
-        margin-top: 20px;
-    }
+.punkt {
+    width: 7%;
 }
 
-
-/* Sehr kleine Handys */
-
-@media (max-width: 350px) {
-
-    .uebermich {
-        padding: 25px 5%;
-    }
-
-    .uebermich div {
-        padding: 22px 17px;
-    }
-
-    .uebermich h1 {
-        font-size: 26px;
-    }
-
-    .uebermich h4 {
-        font-size: 15px;
-    }
-}
-/* RESPONSIVE DESIGN – CHÖRBLI */
-
-/* Tablet */
-@media (max-width: 900px) {
-    .bestandteile {
-        gap: 25px;
-        padding: 40px 5%;
-    }
-
-    .bestandteile > img {
-        width: 48%;
-        height: 650px;
-        object-fit: cover;
-    }
-
-    .bestandteile div {
-        width: 52%;
-        height: auto;
-        min-height: 650px;
-        padding: 40px 25px;
-    }
-
-    .bestandteile h1 {
-        font-size: 32px;
-    }
-
-    .bestandteile h4 {
-        margin-top: 35px;
-        font-size: 20px;
-    }
+.section2 {
+    padding: 15px 0 30px;
 }
 
-/* Handy */
-@media (max-width: 600px) {
-    .bestandteile {
-        min-height: auto;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 22px;
-        padding: 30px 6%;
-    }
-
-    .bestandteile > img {
-        width: 100%;
-        height: auto;
-        max-height: 480px;
-        aspect-ratio: 4 / 5;
-        object-fit: cover;
-        border-radius: 35px;
-    }
-
-    .bestandteile div {
-        width: 100%;
-        height: auto;
-        min-height: auto;
-        padding: 25px 22px;
-        border-radius: 40px;
-    }
-
-    .bestandteile h1 {
-        font-size: 30px;
-        margin: 0;
-    }
-
-    .bestandteile h4 {
-        font-size: 17px;
-        line-height: 1.5;
-        margin-top: 20px;
-    }
+.section2 > h2 {
+    font-size: var(--mobile-heading-2-size);
+    margin: 10px 0 25px;
+    padding: 0 4%;
 }
 
-/* Sehr kleine Handys */
-@media (max-width: 350px) {
-    .bestandteile {
-        padding: 25px 5%;
-    }
+.section2 > section {
+    width: 92%;
+    gap: 12px;
+    margin-bottom: 30px;
+}
 
-    .bestandteile div {
-        padding: 22px 17px;
-    }
+.section2 > section h3 {
+    font-size: var(--mobile-heading-3-size);
+    padding: 10px;
+}
 
-    .bestandteile h1 {
-        font-size: 26px;
-    }
+.section2 > section p {
+    font-size: var(--mobile-paragraph-size);
+    line-height: 1.4;
+    padding: 14px;
+}
+.section2 > section {
+    width: 92%;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 0 auto 30px;
+}
 
-    .bestandteile h4 {
-        font-size: 15px;
-    }
+/* KONTAKT */
+.kontakt {
+    min-height: auto;
+    padding: 30px 6%;
+}
+
+.kontakt h1 {
+    font-size: var(--mobile-heading-1-size);
+    margin-bottom: 20px;
+}
+
+.contact-form {
+    display: grid;
+    grid-template-columns: 1fr;
+    width: 100%;
+    gap: 10px;
+}
+
+.contact-form label {
+    font-size: var(--mobile-heading-4-size);
+    margin-top: 10px;
+}
+
+.contact-form input {
+    width: 100%;
+    height: 48px;
+    padding: 10px 16px;
+    border-radius: 22px;
+    font-size: var(--mobile-paragraph-size);
+}
+
+.contact-form textarea {
+    width: 100%;
+    height: 180px;
+    padding: 14px 16px;
+    border-radius: 22px;
+    font-size: var(--mobile-paragraph-size);
+}
+
+.contact-form button {
+    justify-self: center;
+    margin-top: 15px;
+    padding: 10px 25px;
+    font-size: var(--mobile-heading-4-size);
+}
+
+/* IMPRESSUM */
+.impressum {
+    min-height: auto;
+    padding: 30px 6%;
+    gap: 18px;
+}
+
+.impressum h1 {
+    font-size: var(--mobile-heading-1-size);
+}
+
+.impressum > p {
+    font-size: var(--mobile-paragraph-size);
+    line-height: 1.4;
+}
+
+.impressum section {
+    width: 100%;
+    max-width: 100%;
+    gap: 10px;
+    font-size: var(--mobile-paragraph-size);
+}
+
+.impressum h4 {
+    font-size: var(--mobile-heading-3-size);
+}
+
+.impressum p,
+.impressum address {
+    font-size: var(--mobile-paragraph-size);
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+/* ÜBER MICH */
+.uebermich {
+    min-height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    padding: 25px 6%;
+}
+
+.uebermich > img {
+    width: 100%;
+    height: auto;
+    max-height: 420px;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border-radius: 30px;
+}
+
+.uebermich div {
+    width: 100%;
+    height: auto;
+    min-height: auto;
+    padding: 22px;
+    border-radius: 32px;
+}
+
+.uebermich h1 {
+    font-size: var(--mobile-heading-1-size);
+    margin: 0;
+}
+
+.uebermich h4 {
+    font-size: var(--mobile-heading-4-size);
+    line-height: 1.45;
+    margin-top: 15px;
+}
+
+/* BESTANDTEILE */
+.bestandteile {
+    min-height: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+    padding: 25px 6%;
+}
+
+.bestandteile > img {
+    width: 100%;
+    height: auto;
+    max-height: 420px;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border-radius: 30px;
+}
+
+.bestandteile div {
+    width: 100%;
+    height: auto;
+    min-height: auto;
+    padding: 22px;
+    border-radius: 32px;
+}
+
+.bestandteile h1 {
+    font-size: var(--mobile-heading-1-size);
+    margin: 0;
+}
+
+.bestandteile h4 {
+    font-size: var(--mobile-heading-4-size);
+    line-height: 1.45;
+    margin-top: 15px;
+}
+
+/* FOOTER */
+.fuess {
+    padding: 12px 5%;
+}
+
+.fuess a,
+.fuess button {
+    font-size: var(--mobile-paragraph-size);
+}
+
+.fuess button {
+    padding: 8px 12px;
+}
 }
