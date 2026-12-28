@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <title>Freitag Tasche</title>
     <link rel="stylesheet" href="css/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 </head>
 <body>
 <!--Chopf-->
@@ -16,7 +17,9 @@
     </a>
     <!-- Navigation Home -->
     <nav>
-        <a href="index.html"><img src="bilder/startseite/hausschwarz.png" alt="Haus"></a>
+        <a href="index.html"><img src="bilder/startseite/hausschwarz.png" alt="Haus" id="home-icon"></a>
+        <a href="uebermich.html">über mich</a>
+        <a href="kontakt.html">kontakt</a>
     </nav>
 
 </header>
@@ -31,6 +34,18 @@
         </div>
     </section>
 </main>
+<!-- Fuess -->
+<footer class="fuess">
 
+    <a href="impressum.html">Impressum</a>
+
+    <!-- Button für Darkmode -->
+    <button id="toggle-theme">
+        Darkmode
+    </button>
+
+</footer>
+<!-- JavaScript für Darkmode -->
+<script src="js/theme-toggle.js" defer></script>
 </body>
 </html>

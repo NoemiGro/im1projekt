@@ -1,11 +1,12 @@
 @import url('https://fonts.googleapis.com/css2?family=Danfo&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Advent+Pro:wght@400&family=Danfo&display=swap');
-    /* ========================================
-       1. CSS-VARIABLEN
-    ======================================== */
 
+/* ========================================
+   1. CSS-VARIABLEN
+======================================== */
+
+/* LIGHTMODE */
 :root {
-    /* Farben */
     --rosa-hell: #D8A6D1;
     --rosa: #C55DB7;
     --gruen: #A6B8A0;
@@ -25,22 +26,36 @@
     /* Allgemeines */
     --seitenbreite: 1100px;
 
-        /* Schriftgrössen */
-        --heading-1-size: 128px;
-        --heading-2-size: 96px;
-        --heading-3-size: 48px;
-        --heading-4-size: 32px;
-        --paragraph-size: 24px;
+    /* Schriftgrössen Laptop */
+    --heading-1-size: 128px;
+    --heading-2-size: 96px;
+    --heading-3-size: 48px;
+    --heading-4-size: 32px;
+    --paragraph-size: 24px;
 
-        /* Schriftarten */
-        --font-heading-1: 'Danfo', serif;
-        --font-heading-2: 'Danfo', serif;
-        --font-heading-3: 'Advent Pro', sans-serif;
-        --font-heading-4: 'Advent Pro', sans-serif;
-        --font-paragraph: 'Advent Pro', sans-serif;
+    /* Schriftgrössen Handy */
+    --mobile-heading-1-size: 38px;
+    --mobile-heading-2-size: 34px;
+    --mobile-heading-3-size: 30px;
+    --mobile-heading-4-size: 16px;
+    --mobile-paragraph-size: 16px;
+
+    /* Schriftarten */
+    --font-heading-1: 'Danfo', serif;
+    --font-heading-2: 'Danfo', serif;
+    --font-heading-3: 'Advent Pro', sans-serif;
+    --font-heading-4: 'Advent Pro', sans-serif;
+    --font-paragraph: 'Advent Pro', sans-serif;
 }
 
-
+/* DARKMODE */
+body[data-theme="dark"] {
+    --rosa-hell: #465A3F;
+    --rosa: #C55DB7;
+    --gruen: #2D3729;
+    --schwarz: #ffffff;
+    --weiss: #ffffff;
+}
 /* ========================================
    2. GRUNDEINSTELLUNGEN
 ======================================== */
@@ -371,7 +386,7 @@ body {
     margin: 0;
 
     font-family: var(--font-paragraph);
-    font-size: var(--paragraph-size-size);
+    font-size: var(--paragraph-size);
     font-weight: normal;
     line-height: 1.5;
     text-align: center;
@@ -649,129 +664,605 @@ Impressum
    9. RESPONSIVE DESIGN
 ======================================== */
 
-@media (max-width: 600px) {
-
-    /* Header */
+/* Tablet und kleinere Laptops */
+@media (max-width: 900px) {
 
     .chopf {
-        min-height: 50px;
-        padding: 5px 2%;
+        padding: 8px 3%;
     }
 
     .chopf p {
-        font-size: clamp(20px, 6vw, 29px);
-        letter-spacing: -1px;
+        font-size: clamp(42px, 8vw, 80px);
     }
 
     .chopf nav {
-        gap: 12px;
+        gap: 20px;
     }
 
     .chopf nav a {
-        font-size: 10px;
-    }
-
-    .chopf nav img {
-        width: 18px;
-        height: 18px;
-    }
-
-
-    /* Fahrrad */
-
-    .section1 {
-        padding: 20px 0;
+        font-size: 20px;
     }
 
     .section1 > div:first-child {
-        width: 85%;
+        width: 90%;
     }
 
     .section1 > div:last-child {
-        right: 6%;
-        bottom: 10%;
+        right: 3%;
+        bottom: 5%;
     }
 
     .section1 h3 {
-        font-size: 12px;
-        padding: 10px;
-    }
-
-
-    /* Geschichten */
-
-    .section2 {
-        padding-top: 10px;
+        font-size: 24px;
     }
 
     .section2 > h2 {
-        font-size: clamp(23px, 6vw, 30px);
-        margin-bottom: 25px;
+        font-size: clamp(48px, 8vw, 72px);
     }
 
     .section2 > section {
-        width: 90%;
-        grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.25fr);
-        gap: 8px 12px;
-        margin-bottom: 30px;
-    }
-
-    .section2 > section:nth-of-type(even) {
-        grid-template-areas:
-            "bild titel"
-            "bild text";
+        width: 92%;
+        gap: 12px 16px;
     }
 
     .section2 > section h3 {
-        font-size: 13px;
-        padding: 8px 5px;
+        font-size: 30px;
     }
 
     .section2 > section p {
-        font-size: 9px;
-        line-height: 1.45;
+        font-size: 18px;
+    }
+}
+
+
+/* Handy */
+@media (max-width: 600px) {
+
+    /* Schriftgrössen */
+    :root {
+        --heading-1-size: var(--mobile-heading-1-size);
+        --heading-2-size: var(--mobile-heading-2-size);
+        --heading-3-size: var(--mobile-heading-3-size);
+        --heading-4-size: var(--mobile-heading-4-size);
+        --paragraph-size: var(--mobile-paragraph-size);
+    }
+
+    /* Header */
+    .chopf {
+        min-height: auto;
+        padding: 12px 10px;
+        flex-direction: column;
+        justify-content: center;
+        gap: 8px;
+    }
+
+    .chopf p {
+        font-size: clamp(28px, 8vw, 38px);
+        letter-spacing: -1px;
+    }
+
+    .chopf p img {
+        width: 0.8em;
+        height: 0.8em;
+    }
+
+    .chopf nav {
+        justify-content: center;
+        gap: 25px;
+    }
+
+    .chopf nav a {
+        font-size: 16px;
+    }
+
+    .chopf nav img {
+        width: 20px;
+        height: 20px;
+    }
+
+
+    /* Fahrradbild */
+    .section1 {
+        padding: 20px 0;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .section1 > div:first-child {
+        width: 96%;
+    }
+
+    .section1 > div:last-child {
+        position: static;
+        margin: 0;
+    }
+
+    .section1 h3 {
+        font-size: 20px;
+        padding: 10px 18px;
+    }
+
+    .punkt {
+        width: 7%;
+    }
+
+
+    /* Donnas Geschichte */
+    .section2 {
+        padding: 15px 0 30px;
+    }
+
+    .section2 > h2 {
+        font-size: clamp(28px, 8vw, 38px);
+        margin: 10px 0 25px;
+        padding: 0 4%;
+    }
+
+    /* Geschichten untereinander */
+    .section2 > section {
+        width: 92%;
+        margin: 0 auto 35px;
+
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .section2 > section h3 {
+        width: 100%;
+        font-size: 24px;
         padding: 12px 10px;
     }
 
     .section2 > section img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 1.35 / 1;
         border-radius: 20px;
+    }
+
+    .section2 > section p {
+        width: 100%;
+        font-size: 16px;
+        line-height: 1.5;
+        padding: 16px;
+        border-radius: 22px;
+        text-align: left;
     }
 
 
     /* Footer */
-
     .fuess {
-        padding: 15px 3%;
+        padding: 15px 5%;
     }
 
     .fuess a {
-        font-size: 10px;
+        font-size: 15px;
     }
 
     .fuess button {
-        font-size: 10px;
-        padding: 5px 10px;
+        font-size: 15px;
+        padding: 8px 12px;
     }
 }
 
 
-/* ========================================
-   10. SEHR KLEINE BILDSCHIRME
-======================================== */
-
+/* Sehr kleine Handys */
 @media (max-width: 350px) {
 
     .chopf nav {
-        gap: 7px;
+        gap: 16px;
     }
 
-    .section2 > section p {
-        font-size: 8px;
-        padding: 9px 7px;
+    .chopf nav a {
+        font-size: 14px;
     }
 
     .section2 > section h3 {
-        font-size: 11px;
+        font-size: 21px;
+    }
+
+    .section2 > section p {
+        font-size: 15px;
+        padding: 13px;
     }
 }
-```
+
+/* ========================================
+   MOBILE DESIGN – KONTAKTSEITE
+======================================== */
+
+@media (max-width: 900px) {
+
+    .kontakt {
+        padding: 30px 5%;
+    }
+
+    .contact-form {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+        column-gap: 35px;
+        row-gap: 30px;
+        max-width: 100%;
+    }
+
+    .contact-form textarea {
+        width: 100%;
+        max-width: 100%;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    /* Hauptbereich */
+
+    .kontakt {
+        min-height: calc(100vh - 140px);
+        padding: 30px 6%;
+    }
+
+    /* Überschrift */
+
+    .kontakt h1 {
+        font-size: 30px;
+        margin-bottom: 25px;
+    }
+
+    /* Kontaktformular */
+
+    .contact-form {
+        display: grid;
+        grid-template-columns: 1fr;
+        column-gap: 0;
+        row-gap: 12px;
+        width: 100%;
+    }
+
+    /* Beschriftungen */
+
+    .contact-form label {
+        font-size: 18px;
+        margin-top: 12px;
+    }
+
+    /* Eingabefelder */
+
+    .contact-form input {
+        width: 100%;
+        height: 55px;
+        margin-top: 0;
+        padding: 12px 18px;
+        border-radius: 25px;
+        font-family: var(--font-paragraph);
+        font-size: 16px;
+    }
+
+    /* Nachrichtenfeld */
+
+    .contact-form textarea {
+        width: 100%;
+        height: 220px;
+        margin-top: 0;
+        padding: 16px 18px;
+        border-radius: 25px;
+        font-family: var(--font-paragraph);
+        font-size: 16px;
+    }
+
+    /* Absenden-Button */
+
+    .contact-form button {
+        justify-self: center;
+        margin-top: 20px;
+        padding: 12px 30px;
+        font-size: 18px;
+        border-radius: 30px;
+    }
+}
+
+
+/* Sehr kleine Handys */
+
+@media (max-width: 350px) {
+
+    .kontakt {
+        padding: 25px 5%;
+    }
+
+    .contact-form label {
+        font-size: 16px;
+    }
+
+    .contact-form input {
+        height: 50px;
+    }
+
+    .contact-form textarea {
+        height: 180px;
+    }
+}
+
+/* ========================================
+   MOBILE DESIGN – IMPRESSUM
+======================================== */
+
+@media (max-width: 900px) {
+
+    .impressum {
+        padding: 45px 7%;
+    }
+
+    .impressum section {
+        max-width: 100%;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    /* Hauptbereich */
+
+    .impressum {
+        min-height: calc(100vh - 140px);
+        padding: 30px 7%;
+        gap: 22px;
+    }
+
+    /* Hauptüberschrift */
+
+    .impressum h1 {
+        font-size: 32px;
+    }
+
+    /* Einleitung */
+
+    .impressum > p {
+        font-size: 18px;
+        line-height: 1.4;
+    }
+
+    /* Einzelne Abschnitte */
+
+    .impressum section {
+        width: 100%;
+        gap: 12px;
+        font-size: 16px;
+    }
+
+    /* Unterüberschriften */
+
+    .impressum h4 {
+        font-size: 22px;
+    }
+
+    /* Text */
+
+    .impressum p,
+    .impressum address {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .impressum address {
+        overflow-wrap: anywhere;
+    }
+}
+
+
+/* Sehr kleine Handys */
+
+@media (max-width: 350px) {
+
+    .impressum {
+        padding: 25px 5%;
+    }
+
+    .impressum h1 {
+        font-size: 28px;
+    }
+
+    .impressum h4 {
+        font-size: 20px;
+    }
+
+    .impressum p,
+    .impressum address {
+        font-size: 15px;
+    }
+}
+
+/* ========================================
+   MOBILE DESIGN – ÜBER MICH
+======================================== */
+
+@media (max-width: 900px) {
+
+    .uebermich {
+        gap: 25px;
+        padding: 40px 5%;
+    }
+
+    .uebermich > img {
+        width: 48%;
+        height: 650px;
+    }
+
+    .uebermich div {
+        width: 52%;
+        height: auto;
+        min-height: 650px;
+        padding: 40px 25px;
+    }
+
+    .uebermich h1 {
+        font-size: 32px;
+    }
+
+    .uebermich h4 {
+        margin-top: 35px;
+        font-size: 20px;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    /* Hauptbereich */
+
+    .uebermich {
+        min-height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 22px;
+        padding: 30px 6%;
+    }
+
+    /* Bild */
+
+    .uebermich > img {
+        width: 100%;
+        height: auto;
+        max-height: 480px;
+        aspect-ratio: 4 / 5;
+        object-fit: cover;
+        border-radius: 35px;
+    }
+
+    /* Textbox */
+
+    .uebermich div {
+        width: 100%;
+        height: auto;
+        min-height: auto;
+        padding: 25px 22px;
+        border-radius: 40px;
+    }
+
+    /* Überschrift */
+
+    .uebermich h1 {
+        font-size: 30px;
+        margin: 0;
+    }
+
+    /* Beschreibung */
+
+    .uebermich h4 {
+        font-size: 17px;
+        line-height: 1.5;
+        margin-top: 20px;
+    }
+}
+
+
+/* Sehr kleine Handys */
+
+@media (max-width: 350px) {
+
+    .uebermich {
+        padding: 25px 5%;
+    }
+
+    .uebermich div {
+        padding: 22px 17px;
+    }
+
+    .uebermich h1 {
+        font-size: 26px;
+    }
+
+    .uebermich h4 {
+        font-size: 15px;
+    }
+}
+/* RESPONSIVE DESIGN – CHÖRBLI */
+
+/* Tablet */
+@media (max-width: 900px) {
+    .bestandteile {
+        gap: 25px;
+        padding: 40px 5%;
+    }
+
+    .bestandteile > img {
+        width: 48%;
+        height: 650px;
+        object-fit: cover;
+    }
+
+    .bestandteile div {
+        width: 52%;
+        height: auto;
+        min-height: 650px;
+        padding: 40px 25px;
+    }
+
+    .bestandteile h1 {
+        font-size: 32px;
+    }
+
+    .bestandteile h4 {
+        margin-top: 35px;
+        font-size: 20px;
+    }
+}
+
+/* Handy */
+@media (max-width: 600px) {
+    .bestandteile {
+        min-height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 22px;
+        padding: 30px 6%;
+    }
+
+    .bestandteile > img {
+        width: 100%;
+        height: auto;
+        max-height: 480px;
+        aspect-ratio: 4 / 5;
+        object-fit: cover;
+        border-radius: 35px;
+    }
+
+    .bestandteile div {
+        width: 100%;
+        height: auto;
+        min-height: auto;
+        padding: 25px 22px;
+        border-radius: 40px;
+    }
+
+    .bestandteile h1 {
+        font-size: 30px;
+        margin: 0;
+    }
+
+    .bestandteile h4 {
+        font-size: 17px;
+        line-height: 1.5;
+        margin-top: 20px;
+    }
+}
+
+/* Sehr kleine Handys */
+@media (max-width: 350px) {
+    .bestandteile {
+        padding: 25px 5%;
+    }
+
+    .bestandteile div {
+        padding: 22px 17px;
+    }
+
+    .bestandteile h1 {
+        font-size: 26px;
+    }
+
+    .bestandteile h4 {
+        font-size: 15px;
+    }
+}
