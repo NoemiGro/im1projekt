@@ -2,7 +2,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Advent+Pro:wght@400&family=Danfo&display=swap');
 
 /* ========================================
-   1. CSS-VARIABLEN
+CSS-VARIABLEN
 ======================================== */
 
 /* LIGHTMODE */
@@ -57,7 +57,7 @@ body[data-theme="dark"] {
     --weiss: #ffffff;
 }
 /* ========================================
-   2. GRUNDEINSTELLUNGEN
+GRUNDEINSTELLUNGEN
 ======================================== */
 
 * {
@@ -73,14 +73,14 @@ body {
 
 
 /* ========================================
-   3. HEADER
+HEADER
 ======================================== */
 
 .chopf {
     background-color: var(--rosa-hell);
     width: 100%;
     min-height: 75px;
-    padding: 5px 3%;
+    padding: var(--abstand-klein) 3%;
 
     display: flex;
     justify-content: space-between;
@@ -123,7 +123,7 @@ body {
     color: var(--schwarz);
     text-decoration: none;
     font-family: var(--font-heading-4);
-    font-size:var(--heading-4-size);
+    font-size: var(--heading-4-size);
     font-weight: normal;
 }
 
@@ -142,13 +142,13 @@ body {
 
 
 /* ========================================
-   4. STARTBILD / FAHRRAD
+STARTBILD / FAHRRAD
 ======================================== */
 
 .section1 {
     background-color: var(--gruen);
     margin: 0;
-    padding: 30px 0 20px;
+    padding: var(--abstand-mittel), 0;
 
     position: relative;
 
@@ -188,7 +188,6 @@ body {
     border-radius: 50%;
     transform: translate(-50%, -50%);
     opacity: 75%;
-    transition: transform 0.2s ease, opacity 0.2s ease;
 }
 
 .punkt:hover {
@@ -238,7 +237,7 @@ body {
 
 .section1 h3 {
     background-color: var(--rosa-hell);
-    padding: 15px;
+    padding: var(--abstand-klein);
     border-radius: var(--rundung-mittel);
     font-family: var(--font-heading-3);
     font-size: var(--heading-3-size);
@@ -259,39 +258,38 @@ body {
     display: flex;
     align-items: center;
     justify-content: center;
-   gap: var(--abstand-gross);
-
-    padding: 60px 5%;
+    gap: var(--abstand-gross);
+    padding: var(--abstand-gross) 5%;
 }
 
 
 /* Bild */
-.bestandteile > img {
+.bestandteile img {
     width: 50%;
     height: 480px;
 
     object-fit: cover;
-    border-radius: 45px;
+    border-radius: var(--rundung-gross);
 }
 
 /* Textbox */
 .bestandteile div {
     width: 47%;
-    height: 650px;
+    height: 620px;
 
     background-color: var(--rosa-hell);
-    border-radius: 65px;
+    border-radius: var(--rundung-gross);
 
     display: flex;
     flex-direction: column;
     align-items: center;
 
-    padding: 55px 40px;
+    padding: var(--abstand-gross);
 }
 
 /* Überschrift */
 .bestandteile h1 {
-   font-family: var(--font-heading-3);
+    font-family: var(--font-heading-3);
     font-size: var(--heading-3-size);
     font-weight: normal;
     text-align: center;
@@ -300,23 +298,21 @@ body {
 
 /* Beschreibung */
 .bestandteile h4 {
-   font-family: var(--font-heading-4);
+    font-family: var(--font-heading-4);
     font-size: var(--heading-4-size);
     font-weight: normal;
-    line-height: 1.45;
+    line-height: 1.5;
     text-align: center;
-
-    margin-top: 100px;
     color: var(--schwarz);
 }
 /* ========================================
-   5. DONNAS GESCHICHTE
+DONNAS GESCHICHTE
 ======================================== */
 
 .section2 {
     background-color: var(--gruen);
     margin: 0;
-    padding: 20px 0 50px;
+    padding: var(--abstand-mittel) 0 var(--abstand-gross);
 }
 
 /* Überschrift */
@@ -326,7 +322,7 @@ body {
     font-family: var(--font-heading-2);
     font-size: var(--heading-2-size);
     font-weight: normal;
-    margin: 10px;
+    margin: var(--abstand-klein);
     padding: 0 3%;
     max-width: var(--seitenbreite);
 }
@@ -345,7 +341,7 @@ body {
 
 
 /* ========================================
-   6. DIE FÜNF GESCHICHTEN
+DIE FÜNF GESCHICHTEN
 ======================================== */
 
 .section2 > section {
@@ -354,12 +350,12 @@ body {
     margin: 0 auto var(--abstand-gross);
 
     display: grid;
-    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.25fr);
+    grid-template-columns: 1fr 1.25fr;
     grid-template-areas:
         "titel bild"
         "text bild";
 
-    gap: var(--abstand-klein) var(--abstand-mittel);
+    gap: var(--abstand-klein) var(--abstand-gross);
     align-items: center;
 }
 
@@ -371,7 +367,7 @@ body {
     background-color: var(--rosa-hell);
     border-radius: var(--rundung-mittel);
 
-    padding: 12px 10px;
+    padding: var(--abstand-klein);
     margin: 0;
 
     font-family: var(--font-heading-3);
@@ -388,7 +384,7 @@ body {
     background-color: var(--rosa-hell);
     border-radius: var(--rundung-gross);
 
-    padding: 22px 18px;
+    padding: var(--abstand-mittel);
     margin: 0;
 
     font-family: var(--font-paragraph);
@@ -402,11 +398,8 @@ body {
 
 .section2 > section img {
     grid-area: bild;
-
-    display: block;
     width: 100%;
     height: auto;
-    aspect-ratio: 1.35 / 1;
 
     object-fit: cover;
     border-radius: var(--rundung-gross);
@@ -424,31 +417,30 @@ body {
     justify-content: center;
     gap: var(--abstand-gross);
 
-    padding: 60px 5%;
+    padding: var(--abstand-gross) 5%;
 }
 
 /* Bild */
-.uebermich > img {
+.uebermich img {
     width: 50%;
-    height: 1000px;
-
+    height: 950px;
     object-fit: cover;
-    border-radius: 45px;
+    border-radius: var(--rundung-gross);
 }
 
 /* Textbox */
 .uebermich div {
     width: 47%;
-    height: 1000px;
+    height: 950px;
 
     background-color: var(--rosa-hell);
-    border-radius: 65px;
+    border-radius: var(--rundung-gross);
 
     display: flex;
     flex-direction: column;
     align-items: center;
 
-    padding: 55px 40px;
+    padding: var(--abstand-gross);
 }
 
 /* Überschrift */
@@ -465,10 +457,10 @@ body {
     font-family: var(--font-heading-4);
     font-size: var(--heading-4-size);
     font-weight: normal;
-    line-height: 1.45;
+    line-height: 1.5;
     text-align: center;
 
-    margin-top: 100px;
+    margin-top: var(--abstand-mittel);
     color: var(--schwarz);
 }
 /* ========================================
@@ -478,15 +470,15 @@ Kontakt
 .kontakt {
     min-height: calc(100vh - 176px);
     background-color: var(--gruen);
-    padding: 25px 2.2%;
+    padding: var(--abstand-mittel) 2.2%;
 }
 
 /* Überschrift */
 .kontakt h1 {
-   font-family: var(--font-heading-3);
-font-size: var(--heading-3-size);
+    font-family: var(--font-heading-3);
+    font-size: var(--heading-3-size);
     font-weight: normal;
-    margin: 0 0 25px 0;
+    margin: 0 0 var(--abstand-mittel) 0;
     color: var(--schwarz);
 }
 
@@ -494,8 +486,8 @@ font-size: var(--heading-3-size);
 .contact-form {
     display: grid;
     grid-template-columns: 385px 385px;
-    column-gap: 195px;
-    row-gap: 60px;
+    column-gap: var(--abstand-gross);
+    row-gap: var(--abstand-gross);
     align-items: start;
 }
 
@@ -512,12 +504,12 @@ font-size: var(--heading-3-size);
     display: block;
     width: 100%;
     height: 82px;
-    margin-top: 35px;
+    margin-top: var(--abstand-gross);
 
     background-color: var(--rosa-hell);
     border: none;
-    border-radius: var(--abstand-gross);
-    padding: 15px 25px;
+    border-radius: var(--rundung-gross);
+    padding: var(--abstand-klein) var(--abstand-mittel);
     box-sizing: border-box;
 }
 
@@ -525,12 +517,12 @@ font-size: var(--heading-3-size);
 .contact-form textarea {
     width: 580px;
     height: 325px;
-    margin-top: 35px;
+    margin-top: var(--abstand-gross);
 
     background-color: var(--rosa-hell);
     border: none;
-    border-radius: 40px;
-    padding: 20px;
+    border-radius: var(--rundung-gross);
+    padding: var(--abstand-mittel);
     box-sizing: border-box;
     resize: vertical;
 }
@@ -543,9 +535,9 @@ font-size: var(--heading-3-size);
     background-color: var(--rosa);
     color: var(--schwarz);
     border: none;
-    border-radius: var(--abstand-gross);
+    border-radius: var(--rundung-gross);
 
-    padding: 18px 25px;
+    padding: var(--abstand-mittel) var(--abstand-mittel);
     font-family: var(--font-heading-4);
     font-size: var(--heading-4-size);
     cursor: pointer;
@@ -562,7 +554,7 @@ Impressum
     flex-direction: column;
 
 
-    padding: 60px 10%;
+    padding: var(--abstand-gross) 10%;
     gap: var(--abstand-mittel);
 }
 
@@ -626,7 +618,7 @@ FOOTER
 .fuess {
     background-color: var(--rosa);
     margin: 0;
-    padding: 20px 3%;
+    padding: var(--abstand-mittel) 3%;
 
     display: flex;
     justify-content: space-between;
@@ -652,10 +644,10 @@ FOOTER
     color: var(--schwarz);
 
     border: none;
-    border-radius: 20px;
+    border-radius: var(--rundung-mittel);
 
-    padding: 7px 15px;
- font-family: var(--font-heading-4);
+    padding: var(--abstand-klein) var(--abstand-klein);
+    font-family: var(--font-heading-4);
     font-size: var(--heading-4-size);
 
     cursor: pointer;
@@ -669,261 +661,261 @@ FOOTER
 Responsive Design
 ======================================== */
 @media (max-width: 768px) {
-/* HEADER */
-.chopf {
-    min-height: auto;
-    padding: 12px 3%;
-    gap: 10px;
-}
+    /* HEADER */
+    .chopf {
+        min-height: auto;
+        padding: var(--abstand-klein) 3%;
+        gap: var(--abstand-klein);
+    }
 
-.chopf p {
-    font-size: var(--mobile-heading-1-size);
-    letter-spacing: -1px;
-}
+    .chopf p {
+        font-size: var(--mobile-heading-1-size);
+        letter-spacing: -1px;
+    }
 
-.chopf p img {
-    width: 0.8em;
-    height: 0.8em;
-}
+    .chopf p img {
+        width: 0.8em;
+        height: 0.8em;
+    }
 
-.chopf nav {
-    gap: clamp(10px, 2vw, 20px);
-}
+    .chopf nav {
+        gap: clamp(var(--abstand-klein), 2vw, var(--abstand-mittel));
+    }
 
-.chopf nav a {
-    font-size: var(--mobile-paragraph-size);
-}
+    .chopf nav a {
+        font-size: var(--mobile-paragraph-size);
+    }
 
-.chopf nav img {
-    width: 20px;
-    height: 20px;
-}
+    .chopf nav img {
+        width: 20px;
+        height: 20px;
+    }
 
-/* HOMEPAGE */
-.section1 {
-    padding: 20px 0;
-    gap: 15px;
-}
+    /* HOMEPAGE */
+    .section1 {
+        padding: var(--abstand-mittel) 0;
+        gap: var(--abstand-klein);
+    }
 
-.section1 > div:first-child {
-    width: 94%;
-}
+    .section1 > div:first-child {
+        width: 94%;
+    }
 
-.section1 > div:last-child {
-    right: 3%;
-    bottom: 5%;
-}
+    .section1 > div:last-child {
+        right: 3%;
+        bottom: 5%;
+    }
 
-.section1 h3 {
-    font-size: var(--mobile-heading-4-size);
-    padding: 10px 16px;
-}
+    .section1 h3 {
+        font-size: var(--mobile-heading-4-size);
+        padding: var(--abstand-klein) var(--abstand-mittel);
+    }
 
-.punkt {
-    width: 7%;
-}
+    .punkt {
+        width: 7%;
+    }
 
-.section2 {
-    padding: 15px 0 30px;
-}
+    .section2 {
+        padding: var(--abstand-klein) 0 var(--abstand-mittel);
+    }
 
-.section2 > h2 {
-    font-size: var(--mobile-heading-2-size);
-    margin: 10px 0 25px;
-    padding: 0 4%;
-}
+    .section2 > h2 {
+        font-size: var(--mobile-heading-2-size);
+        margin: var(--abstand-klein) 0 var(--abstand-mittel);
+        padding: 0 4%;
+    }
 
-.section2 > section {
-    width: 92%;
-    gap: 12px;
-    margin-bottom: 30px;
-}
+    .section2 > section {
+        width: 92%;
+        gap: var(--abstand-klein);
+        margin-bottom: var(--abstand-mittel);
+    }
 
-.section2 > section h3 {
-    font-size: var(--mobile-heading-3-size);
-    padding: 10px;
-}
+    .section2 > section h3 {
+        font-size: var(--mobile-heading-3-size);
+        padding: var(--abstand-klein);
+    }
 
-.section2 > section p {
-    font-size: var(--mobile-paragraph-size);
-    line-height: 1.4;
-    padding: 14px;
-}
-.section2 > section {
-    width: 92%;
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    margin: 0 auto 30px;
-}
+    .section2 > section p {
+        font-size: var(--mobile-paragraph-size);
+        line-height: 1.4;
+        padding: var(--abstand-klein);
+    }
+    .section2 > section {
+        width: 92%;
+        display: flex;
+        flex-direction: column;
+        gap: var(--abstand-klein);
+        margin: 0 auto var(--abstand-mittel);
+    }
 
-/* KONTAKT */
-.kontakt {
-    min-height: auto;
-    padding: 30px 6%;
-}
+    /* KONTAKT */
+    .kontakt {
+        min-height: auto;
+        padding: var(--abstand-mittel) 6%;
+    }
 
-.kontakt h1 {
-    font-size: var(--mobile-heading-1-size);
-    margin-bottom: 20px;
-}
+    .kontakt h1 {
+        font-size: var(--mobile-heading-1-size);
+        margin-bottom: var(--abstand-mittel);
+    }
 
-.contact-form {
-    display: grid;
-    grid-template-columns: 1fr;
-    width: 100%;
-    gap: 10px;
-}
+    .contact-form {
+        display: grid;
+        grid-template-columns: 1fr;
+        width: 100%;
+        gap: var(--abstand-klein);
+    }
 
-.contact-form label {
-    font-size: var(--mobile-heading-4-size);
-    margin-top: 10px;
-}
+    .contact-form label {
+        font-size: var(--mobile-heading-4-size);
+        margin-top: var(--abstand-klein);
+    }
 
-.contact-form input {
-    width: 100%;
-    height: 48px;
-    padding: 10px 16px;
-    border-radius: 22px;
-    font-size: var(--mobile-paragraph-size);
-}
+    .contact-form input {
+        width: 100%;
+        height: 48px;
+        padding: var(--abstand-klein) var(--abstand-mittel);
+        border-radius: var(--rundung-mittel);
+        font-size: var(--mobile-paragraph-size);
+    }
 
-.contact-form textarea {
-    width: 100%;
-    height: 180px;
-    padding: 14px 16px;
-    border-radius: 22px;
-    font-size: var(--mobile-paragraph-size);
-}
+    .contact-form textarea {
+        width: 100%;
+        height: 180px;
+        padding: var(--abstand-klein) var(--abstand-mittel);
+        border-radius: var(--rundung-mittel);
+        font-size: var(--mobile-paragraph-size);
+    }
 
-.contact-form button {
-    justify-self: center;
-    margin-top: 15px;
-    padding: 10px 25px;
-    font-size: var(--mobile-heading-4-size);
-}
+    .contact-form button {
+        justify-self: center;
+        margin-top: var(--abstand-klein);
+        padding: var(--abstand-klein) var(--abstand-mittel);
+        font-size: var(--mobile-heading-4-size);
+    }
 
-/* IMPRESSUM */
-.impressum {
-    min-height: auto;
-    padding: 30px 6%;
-    gap: 18px;
-}
+    /* IMPRESSUM */
+    .impressum {
+        min-height: auto;
+        padding: var(--abstand-mittel) 6%;
+        gap: var(--abstand-mittel);
+    }
 
-.impressum h1 {
-    font-size: var(--mobile-heading-1-size);
-}
+    .impressum h1 {
+        font-size: var(--mobile-heading-1-size);
+    }
 
-.impressum > p {
-    font-size: var(--mobile-paragraph-size);
-    line-height: 1.4;
-}
+    .impressum > p {
+        font-size: var(--mobile-paragraph-size);
+        line-height: 1.4;
+    }
 
-.impressum section {
-    width: 100%;
-    max-width: 100%;
-    gap: 10px;
-    font-size: var(--mobile-paragraph-size);
-}
+    .impressum section {
+        width: 100%;
+        max-width: 100%;
+        gap: var(--abstand-klein);
+        font-size: var(--mobile-paragraph-size);
+    }
 
-.impressum h4 {
-    font-size: var(--mobile-heading-3-size);
-}
+    .impressum h4 {
+        font-size: var(--mobile-heading-3-size);
+    }
 
-.impressum p,
-.impressum address {
-    font-size: var(--mobile-paragraph-size);
-    line-height: 1.4;
-    overflow-wrap: anywhere;
-}
+    .impressum p,
+    .impressum address {
+        font-size: var(--mobile-paragraph-size);
+        line-height: 1.4;
+        overflow-wrap: anywhere;
+    }
 
-/* ÜBER MICH */
-.uebermich {
-    min-height: auto;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 18px;
-    padding: 25px 6%;
-}
+    /* ÜBER MICH */
+    .uebermich {
+        min-height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: var(--abstand-mittel);
+        padding: var(--abstand-mittel) 6%;
+    }
 
-.uebermich > img {
-    width: 100%;
-    height: auto;
-    max-height: 420px;
-    aspect-ratio: 4 / 5;
-    object-fit: cover;
-    border-radius: 30px;
-}
+    .uebermich > img {
+        width: 100%;
+        height: auto;
+        max-height: 420px;
+        aspect-ratio: 4 / 5;
+        object-fit: cover;
+        border-radius: var(--rundung-gross);
+    }
 
-.uebermich div {
-    width: 100%;
-    height: auto;
-    min-height: auto;
-    padding: 22px;
-    border-radius: 32px;
-}
+    .uebermich div {
+        width: 100%;
+        height: auto;
+        min-height: auto;
+        padding: var(--abstand-mittel);
+        border-radius: var(--rundung-gross);
+    }
 
-.uebermich h1 {
-    font-size: var(--mobile-heading-1-size);
-    margin: 0;
-}
+    .uebermich h1 {
+        font-size: var(--mobile-heading-1-size);
+        margin: 0;
+    }
 
-.uebermich h4 {
-    font-size: var(--mobile-heading-4-size);
-    line-height: 1.45;
-    margin-top: 15px;
-}
+    .uebermich h4 {
+        font-size: var(--mobile-heading-4-size);
+        line-height: 1.45;
+        margin-top: var(--abstand-klein);
+    }
 
-/* BESTANDTEILE */
-.bestandteile {
-    min-height: auto;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 18px;
-    padding: 25px 6%;
-}
+    /* BESTANDTEILE */
+    .bestandteile {
+        min-height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: var(--abstand-mittel);
+        padding: var(--abstand-mittel) 6%;
+    }
 
-.bestandteile > img {
-    width: 100%;
-    height: auto;
-    max-height: 420px;
-    aspect-ratio: 4 / 5;
-    object-fit: cover;
-    border-radius: 30px;
-}
+    .bestandteile > img {
+        width: 100%;
+        height: auto;
+        max-height: 420px;
+        aspect-ratio: 4 / 5;
+        object-fit: cover;
+        border-radius: var(--rundung-gross);
+    }
 
-.bestandteile div {
-    width: 100%;
-    height: auto;
-    min-height: auto;
-    padding: 22px;
-    border-radius: 32px;
-}
+    .bestandteile div {
+        width: 100%;
+        height: auto;
+        min-height: auto;
+        padding: var(--abstand-mittel);
+        border-radius: var(--rundung-gross);
+    }
 
-.bestandteile h1 {
-    font-size: var(--mobile-heading-1-size);
-    margin: 0;
-}
+    .bestandteile h1 {
+        font-size: var(--mobile-heading-1-size);
+        margin: 0;
+    }
 
-.bestandteile h4 {
-    font-size: var(--mobile-heading-4-size);
-    line-height: 1.45;
-    margin-top: 15px;
-}
+    .bestandteile h4 {
+        font-size: var(--mobile-heading-4-size);
+        line-height: 1.45;
+        margin-top: var(--abstand-klein);
+    }
 
-/* FOOTER */
-.fuess {
-    padding: 12px 5%;
-}
+    /* FOOTER */
+    .fuess {
+        padding: var(--abstand-klein) 5%;
+    }
 
-.fuess a,
-.fuess button {
-    font-size: var(--mobile-paragraph-size);
-}
+    .fuess a,
+    .fuess button {
+        font-size: var(--mobile-paragraph-size);
+    }
 
-.fuess button {
-    padding: 8px 12px;
-}
+    .fuess button {
+        padding: var(--abstand-klein) var(--abstand-klein);
+    }
 }
