@@ -470,7 +470,7 @@ Kontakt
 .kontakt {
     min-height: calc(100vh - 176px);
     background-color: var(--gruen);
-    padding: var(--abstand-mittel) 2.2%;
+    padding:var(--abstand-gross)5%;
 }
 
 /* Überschrift */
@@ -504,7 +504,7 @@ Kontakt
     display: block;
     width: 100%;
     height: 82px;
-    margin-top: var(--abstand-gross);
+    margin-top: var(--abstand-mittel);
 
     background-color: var(--rosa-hell);
     border: none;
@@ -517,7 +517,7 @@ Kontakt
 .contact-form textarea {
     width: 580px;
     height: 325px;
-    margin-top: var(--abstand-gross);
+    margin-top: var(--abstand-mittel);
 
     background-color: var(--rosa-hell);
     border: none;
@@ -554,7 +554,7 @@ Impressum
     flex-direction: column;
 
 
-    padding: var(--abstand-gross) 10%;
+    padding: var(--abstand-gross)5%;
     gap: var(--abstand-mittel);
 }
 
@@ -599,13 +599,13 @@ Impressum
 
 /* Text */
 .impressum p {
-    line-height: 1.6;
+    line-height: 1.5;
 }
 
 /* Adresse */
 .impressum address {
     font-style: normal;
-    line-height: 1.6;
+    line-height: 1.5;
 }
 
 .impressum address p {
@@ -634,7 +634,7 @@ FOOTER
 }
 
 .fuess a:hover {
-    text-decoration: underline;
+    color: var(--gruen);
 }
 
 /* Darkmode-Button */
@@ -646,7 +646,7 @@ FOOTER
     border: none;
     border-radius: var(--rundung-mittel);
 
-    padding: var(--abstand-klein) var(--abstand-klein);
+    padding: var(--abstand-klein);
     font-family: var(--font-heading-4);
     font-size: var(--heading-4-size);
 
